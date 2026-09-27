@@ -6,7 +6,7 @@ June 2026
 
 # INSTALLING A NEXTCLOUD ENVIRONMENT - DOCUMENTATION
 
-[**MAIN PAGE**](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE) | [**TUTORIAL**](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/TUTORIAL)
+[**MAIN PAGE**](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki) | [**TUTORIAL**](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/TUTORIAL)
 
 ---
 
@@ -16,14 +16,14 @@ This documentation provides in-depth explanations of the technologies used in ou
 
 ## SUMMARY
 
-* [1/ NEMU - VIRTUAL ENVIRONMENT](#1-nemu---virtual-environment)
-* [2/ NETWORKS](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION#2-networks)
-* [3/ THE SUDO COMMAND](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION#3-the-sudo-command)
-* [4/ NETWORK CONFIGURATION](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION#4-network-configuration)
-* [5/ PACKAGE MANAGEMENT](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION#5-package-management)
-* [6/ NEXTCLOUD](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION#6-nextcloud)
-* [7/ ONLYOFFICE](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION#7-onlyoffice)
-* [8/ NEXTCLOUD PLUGINS](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION#8-nextcloud-plugins)
+* [1/ NEMU - VIRTUAL ENVIRONMENT](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#1-nemu---virtual-environment)
+* [2/ NETWORKS](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#2-networks)
+* [3/ THE SUDO COMMAND](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#3-the-sudo-command)
+* [4/ NETWORK CONFIGURATION](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#4-network-configuration)
+* [5/ PACKAGE MANAGEMENT](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#5-package-management)
+* [6/ NEXTCLOUD](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#6-nextcloud)
+* [7/ ONLYOFFICE](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#7-onlyoffice)
+* [8/ NEXTCLOUD PLUGINS](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#8-nextcloud-plugins)
 
 ---
 
@@ -130,7 +130,7 @@ A /24 mask means that the first 3 bytes (the first 24 bits, meaning `255.255.255
 
 An interface and the connection point between the computer and the networks. There can there be one or several interface , this corresponds to the number of networks to which the computer is connected.
 
-![image.png](uploads/89c48676204a08049446e54d3caad61c/image.png){width="576" height="285"}
+![image.png](uploads/89c48676204a08049446e54d3caad61c/image.png)
 
 We can here see in the diagram that each machine at the end of networks only has a single interface ( `eth0` ) , the router it has three interface because it is connected to the two sub networks Lan Server and Lan Client and to internet ( `eth2` on the diagram ). This last one will not be to configure in this project. Also its interface can be turn on or turned off , it will be necessary in the project to turn them on.
 
@@ -383,4 +383,4 @@ Allows to create forms and polls directly in Nextcloud.
 
 ---
 
-[**MAIN PAGE** ](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE)| [**TUTORIAL**](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/TUTORIAL)
+[**MAIN PAGE** ](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki)| [**TUTORIAL**](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/TUTORIAL)
