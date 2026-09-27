@@ -520,7 +520,7 @@ For that, we install the heavy desktop client.
 
 > If apt doesn't work, you can also grab the AppImage from https://nextcloud.com/install/
 
-Launch it from the [**XFCE**](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#87-formvox-plugin) desktop, or type `nextcloud` in a terminal -\>
+Launch it from the [**XFCE**](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION#62-xfce) desktop, or type `nextcloud` in a terminal -\>
 
 ![image.png](uploads/6b0fc3d428ceb678d90658959425de0a/image.png)
 
