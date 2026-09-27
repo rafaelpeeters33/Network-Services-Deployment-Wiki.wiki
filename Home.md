@@ -6,7 +6,7 @@ June 2026
 
 # INSTALLING A NEXTCLOUD ENVIRONMENT - MAIN PAGE
 
-[**TUTORIAL**](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/TUTORIAL) | [**DOCUMENTATION**](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION)
+[**TUTORIAL**](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/TUTORIAL) | [**DOCUMENTATION**](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION)
 
 ---
 
@@ -20,9 +20,9 @@ Inside, you will find our step-by-step process for configuring the virtual netwo
 
 ## Quick Navigation
 
-[**INSTALLATION TUTORIAL** ](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/TUTORIAL): Step-by-step guide to setting up the virtual machines, network routing, and the Nextcloud server.
+[**INSTALLATION TUTORIAL** ](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/TUTORIAL): Step-by-step guide to setting up the virtual machines, network routing, and the Nextcloud server.
 
-[**DOCUMENTATION**](https://gitlab-ce.iut.u-bordeaux.fr/rsarrazainpe/s2.03-installation-reseau/-/wikis/MAINPAGE/DOCUMENTATION) : In-depth explanations of the core concepts mobilized in this project.
+[**DOCUMENTATION**](https://github.com/rafaelpeeters33/Network-Services-Deployment-Wiki/wiki/DOCUMENTATION) : In-depth explanations of the core concepts mobilized in this project.
 
 ---
 
