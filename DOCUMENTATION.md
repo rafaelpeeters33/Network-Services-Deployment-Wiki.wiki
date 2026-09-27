@@ -252,7 +252,7 @@ Its role is to make a simple procedure to install, update or delete software, wh
 
 ---
 
-## 6./ NEXTCLOUD
+## 6/ NEXTCLOUD
 
 Nextcloud is an open source drive allowing to store, synchronize and share files, in the manner of a Google Drive or Dropbox. It is requested to installed it on the machine `ncloud`.
 
